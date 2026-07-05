@@ -1,0 +1,255 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+.register-page{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+    background:linear-gradient(-45deg,#4f46e5,#7c3aed,#2563eb,#9333ea);
+
+    background-size:400% 400%;
+
+    animation:bgMove 12s ease infinite;
+
+}
+
+@keyframes bgMove{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
+
+.register-container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.register-box{
+
+    width:100%;
+
+    max-width:430px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-radius:22px;
+
+    padding:40px;
+
+    box-shadow:0 25px 45px rgba(0,0,0,.25);
+
+}
+
+.logo{
+
+    width:80px;
+
+    height:80px;
+
+    margin:0 auto 20px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.2);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:36px;
+
+    color:#fff;
+
+}
+
+.register-box h1{
+
+    text-align:center;
+
+    color:#fff;
+
+    margin-bottom:10px;
+
+    font-size:32px;
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    color:#eee;
+
+    margin-bottom:30px;
+
+}
+
+.input-group{
+
+    margin-bottom:20px;
+
+}
+
+.input-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#fff;
+
+    font-weight:500;
+
+}
+
+.input-group input{
+
+    width:100%;
+
+    height:52px;
+
+    padding:0 16px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,.15);
+
+    border:1px solid rgba(255,255,255,.2);
+
+    color:#fff;
+
+    transition:.3s;
+
+}
+
+.input-group input::placeholder{
+
+    color:#ddd;
+
+}
+
+.input-group input:focus{
+
+    border-color:#fff;
+
+    background:rgba(255,255,255,.2);
+
+    box-shadow:0 0 15px rgba(255,255,255,.2);
+
+}
+
+button{
+
+    width:100%;
+
+    height:52px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#fff;
+
+    color:#4f46e5;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#4f46e5;
+
+    color:#fff;
+
+    transform:translateY(-3px);
+
+}
+
+.login{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    color:#f2f2f2;
+
+}
+
+.login a{
+
+    color:#fff;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+.login a:hover{
+
+    text-decoration:underline;
+
+}
+
+@media(max-width:480px){
+
+    .register-box{
+
+        padding:28px 20px;
+
+    }
+
+    .register-box h1{
+
+        font-size:28px;
+
+    }
+
+}

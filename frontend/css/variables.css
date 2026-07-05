@@ -1,0 +1,26 @@
+:root{
+
+--primary:#4F46E5;
+
+--secondary:#2563EB;
+
+--accent:#06B6D4;
+
+--dark:#0F172A;
+
+--text:#1E293B;
+
+--gray:#64748B;
+
+--background:#F8FAFC;
+
+--white:#FFFFFF;
+
+--border:#E2E8F0;
+
+--radius:18px;
+
+--shadow:
+0 10px 40px rgba(0,0,0,.08);
+
+}
